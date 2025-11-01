@@ -1,0 +1,33 @@
+# Fichiers de configuration PostgreSQL
+*.conf
+*.log
+*.pid
+
+# Fichiers de sauvegarde
+*.backup
+*.bak
+*.sql.bak
+
+# Fichiers temporaires
+*.tmp
+*.temp
+*~
+
+# Fichiers OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Fichiers IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Fichiers de dump personnalisés (à ne pas versionner)
+dump_*.sql
+backup_*.sql
+
+# Variables d'environnement
+.env
+.env.local
